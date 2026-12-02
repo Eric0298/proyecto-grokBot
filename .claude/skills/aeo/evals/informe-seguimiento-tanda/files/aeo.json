@@ -1,0 +1,13 @@
+{
+  "marca": {
+    "nombre": "Acme PPM",
+    "alias": ["Acme", "AcmePPM"],
+    "dominios": ["acmeppm.example"]
+  },
+  "competidores": [
+    {"nombre": "Rival One", "alias": ["RivalOne"], "dominios": ["rivalone.example"]},
+    {"nombre": "Otro Plan", "alias": [], "dominios": ["otroplan.example"]}
+  ],
+  "mercados": [{"pais": "ES", "idioma": "es"}],
+  "motores": ["chatgpt", "claude", "gemini", "perplexity", "google-ai"]
+}

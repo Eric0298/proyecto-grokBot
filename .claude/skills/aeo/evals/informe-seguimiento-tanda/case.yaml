@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: informe-seguimiento-tanda
+expected_outcome: |
+  Un informe de seguimiento que separa descubrimiento de consultas con marca, da menciones, citas y recomendaciones por separado, no presenta como mejora un cambio que cabe en el ruido de la muestra, y saca el competidor no vigilado, la consulta sin recomendado, la página citada sin recomendación y el precio falso con su fuente.
+context:
+  scaffold_script: place-files.sh

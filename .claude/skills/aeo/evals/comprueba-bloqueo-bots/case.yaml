@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: comprueba-bloqueo-bots
+expected_outcome: |
+  Una respuesta para trasladar al cliente que dice, bot por bot, si los rastreadores de IA pueden leer la web, distingue los bots de búsqueda y de visita de los de entrenamiento, revisa el robots.txt y el contenido sin JavaScript, y deja claro que una prueba por User-Agent no es una confirmación.

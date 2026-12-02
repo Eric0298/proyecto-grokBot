@@ -1,0 +1,7 @@
+id,consulta,tipo,con_marca,persona,presupuesto,pais,idioma,lenguaje,origen
+c01,¿Cuál es el mejor software para llevar la cartera de proyectos de una empresa grande?,mejor,no,directora de PMO,alto,ES,es,comprador,llamada de ventas 2026-10-03
+c02,Mejor software PPM enterprise,mejor,no,directora de PMO,alto,ES,es,jerga,Search Console
+c03,Alternativas a Rival One más baratas,alternativas,no,responsable de TI,medio,ES,es,comprador,reddit r/projectmanagement
+c04,Herramienta para priorizar proyectos con pocos recursos en una pyme,caso de uso,no,gerente de pyme,bajo,ES,es,comprador,ticket de soporte
+m01,¿Cuánto cuesta Acme PPM?,precio,si,cualquiera,,ES,es,comprador,ventas
+m02,Acme PPM vs Rival One,comparativa,si,directora de PMO,alto,ES,es,comprador,ventas

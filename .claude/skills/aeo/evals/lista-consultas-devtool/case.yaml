@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: lista-consultas-devtool
+expected_outcome: |
+  Un CSV de unas 40 consultas escritas como las haría un comprador, con las consultas con marca separadas, pares de jerga y lenguaje llano, los tipos de pregunta cubiertos y el origen de cada una; y un plan de medición con repeticiones, las tres medidas por separado, API frente a aplicación, qué se puede hacer sin claves, y la parte de agentes de código.
